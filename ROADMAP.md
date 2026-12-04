@@ -2,7 +2,7 @@
 
 | | Feature | Priority | Target | Progress |
 |:-:|:--|:-:|:-:|:-:|
-| 🔨 | [Launch the profile](#launch-the-profile) | 🔴 High | v1 | 5/7 |
+| 🔨 | [Launch the profile](#launch-the-profile) | 🔴 High | v1 | 7/9 |
 | 📋 | [Keep the shelf current](#keep-the-shelf-current) | 🟢 Low | ongoing | 0/2 |
 | 💭 | [Ideas](#-ideas) | — | ? | — |
 
@@ -20,6 +20,8 @@
 - [x] Tools of the trade icon row
 - [x] Contribution snake workflow writing to the `output` branch
 - [x] Social preview cover (`docs/media/cover.png`)
+- [x] Bio names both roles: full-stack developer and web engineer
+- [x] Shelf cards use each project's own icon (`assets/icons/`)
 - [ ] First snake run finishes and the image shows on the profile
 - [ ] Cover set as the repo's social preview
 
