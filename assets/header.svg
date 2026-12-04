@@ -35,8 +35,8 @@
 <rect x="724" y="336" width="434" height="16" rx="3" fill="url(#wood)" filter="url(#sh)"/>
 <rect x="734" y="352" width="14" height="22" fill="#5e3b1f"/><rect x="1138" y="352" width="14" height="22" fill="#5e3b1f"/>
 <g>
-<g><animateTransform attributeName="transform" type="translate" dur="6s" repeatCount="indefinite" keyTimes="0;0.45;0.55;0.8;1" values="0 0;0 0;0 -14;0 -14;0 0"/><rect x="742" y="100" width="52" height="236" rx="3" fill="#9e2b25"/><rect x="742" y="100" width="52" height="236" rx="3" fill="url(#sheen)"/><rect x="746" y="114" width="44" height="3" fill="#f5e6c8" opacity=".55"/><rect x="746" y="319" width="44" height="3" fill="#f5e6c8" opacity=".55"/>
-<text x="768.0" y="218.0" transform="rotate(-90 768.0 218.0)" text-anchor="middle" dominant-baseline="central" font-family="'JetBrains Mono', Consolas, 'Courier New', monospace" font-size="16" font-weight="700" fill="#f5e6c8" textLength="80.5" lengthAdjust="spacingAndGlyphs">Redline</text></g>
+<g><animateTransform attributeName="transform" type="translate" dur="6s" repeatCount="indefinite" keyTimes="0;0.45;0.55;0.8;1" values="0 0;0 0;0 -14;0 -14;0 0"/><rect x="742" y="100" width="52" height="236" rx="3" fill="#0E3A75"/><rect x="742" y="100" width="52" height="236" rx="3" fill="url(#sheen)"/><rect x="746" y="114" width="44" height="3" fill="#FFFFFF" opacity=".55"/><rect x="746" y="319" width="44" height="3" fill="#FFFFFF" opacity=".55"/>
+<text x="768.0" y="218.0" transform="rotate(-90 768.0 218.0)" text-anchor="middle" dominant-baseline="central" font-family="'JetBrains Mono', Consolas, 'Courier New', monospace" font-size="16" font-weight="700" fill="#FFFFFF" textLength="80.5" lengthAdjust="spacingAndGlyphs">Redline</text></g>
 </g>
 <g>
 <g><rect x="800" y="126" width="44" height="210" rx="3" fill="#2b2117"/><rect x="800" y="126" width="44" height="210" rx="3" fill="url(#sheen)"/><rect x="804" y="140" width="36" height="3" fill="#ffb347" opacity=".55"/><rect x="804" y="319" width="36" height="3" fill="#ffb347" opacity=".55"/>

@@ -54,7 +54,7 @@ for i,s in enumerate(lines):
 sx0, base = 742, 336
 a(f'<rect x="{sx0-18}" y="{base}" width="{W-sx0-24}" height="16" rx="3" fill="url(#wood)" filter="url(#sh)"/>')
 a(f'<rect x="{sx0-8}" y="{base+16}" width="14" height="22" fill="#5e3b1f"/><rect x="{W-62}" y="{base+16}" width="14" height="22" fill="#5e3b1f"/>')
-books=[("Redline",RED,AMBT,52,236),("LocalDock",INK,AMBER,44,210),("Beamer",GREEN,AMBT,40,190),("Simple Todo","#c98a3b",INK,46,224),
+books=[("Redline","#0E3A75","#FFFFFF",52,236),("LocalDock",INK,AMBER,44,210),("Beamer",GREEN,AMBT,40,190),("Simple Todo","#c98a3b",INK,46,224),
        ("Writer","#3d3021",AMBT,36,176),("Stream Deck",REDD,AMBT,42,214),("c2switcher","#8a7359","#fbf6ea",38,198),("gitshift",GREEN,"#fbf6ea",44,226)]
 x=sx0
 for idx,(name,col,tc,bw,bh) in enumerate(books):
